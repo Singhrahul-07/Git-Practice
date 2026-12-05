@@ -21,3 +21,7 @@ Learning Git step by step.
 ## Branch Practice
 
 This change was made on feature-practice branch.
+
+## GitHub Practice
+
+This change was made directly on GitHub.
