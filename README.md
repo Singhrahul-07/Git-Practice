@@ -15,3 +15,9 @@ This is my first Git practice repository.
 - Git staging area
 - Git commits
 - Git status and history
+
+Learning Git step by step.
+
+## Branch Practice
+
+This change was made on feature-practice branch.
